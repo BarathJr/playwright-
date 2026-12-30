@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form </title>
+</head>
+
+<body>
+    <form action="">
+        <label for="user">username</label>
+        <input id="user" name="username" type="text" required><br> <br>
+        <label for="pass">password</label>
+        <input id="pass" name="pass" type="password" required> <br> <br>
+        <label for="cmt">comments</label>
+        <textarea rows="4" cols="20"></textarea><br><br>
+        <label for="cities">select your city</label>
+        <select id="cities">
+            <option value="chn">chennai</option>
+            <option value="mdu">madurai</option>
+            <option value="cbe">coimbatore</option>
+            <option value="trichy">tiruchirappalli</option>
+        </select><br><br>
+        <label for="radio">want to submit</label>
+        <input type="radio">yes</input>
+        <input type="radio">no</input><br><br>
+        <label for="checkbox">fav dish</label><br><br>
+        <input type="checkbox">gobi65 </input><br>
+        <input type="checkbox">paneer tikka</input><br>
+        <input type="checkbox">chicken biriyani</input><br>
+        <input type="checkbox">fish curry</input>
+        <br><br>
+        <label for="dob">date of birth </label>
+        <input type="date" id=dob><br><br>
+        <label for="file">upload file</label><br>
+        <input type="file" accept=".pdf"><br><br>
+        <label for="age">age</label>
+        <input type="number" min="1" max="55" id=contact><br><br>
+        <input type="submit" value="post">
+        <input type="reset" value="clear">
+    </form>
+</body>
+
+</html>
