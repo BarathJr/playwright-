@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Filter Coffee Corner</title>
+</head>
+<body>
+
+  <img src="logo.png" alt="Coffee Logo" width="80" height="80">
+
+  <h1>The Filter Coffee Corner</h1>
+
+  <img src="banner.jpg" alt="Coffee Banner">
+
+  <p>
+    <a href="#story">Story</a> |
+    <a href="#recipe">Recipe</a> |
+    <a href="#words">Coffee Words</a> |
+    <a href="#footer">Go to Bottom</a>
+  </p>
+  <hr>
+
+  <h2 id="story">Our Story</h2>
+  <p><strong>Filter coffee</strong> is <em>more than a drink</em>.</p>
+  <p><u>Note:</u> Use <mark>freshly ground</mark> powder.</p>
+  <p>Price: <del>Rs. 40</del> Rs. 30</p>
+  <p>Made with hot H<sub>2</sub>O. This is our 1<sup>st</sup> shop.</p>
+  <p>Open daily<br>6 AM to 9 PM</p>
+  <p><small>Offer valid while stocks last.</small></p>
+  <hr>
+
+  <h2 id="recipe">How to Make It</h2>
+
+  <h3>Ingredients</h3>
+  <ul>
+    <li>Coffee powder</li>
+    <li>Hot water</li>
+    <li>Milk</li>
+    <li>Sugar</li>
+  </ul>
+
+  <h3>Steps</h3>
+  <ol>
+    <li>Add coffee powder to the filter.</li>
+    <li>Pour hot water and close the lid.</li>
+    <li>Wait 15 minutes.</li>
+    <li>Mix with hot milk and sugar.</li>
+  </ol>
+
+  <h4>Serving Tip</h4>
+  <p>Pour between the tumbler and dabarah to make froth.</p>
+  <h5>Strength</h5>
+  <p>Add more decoction for a stronger cup.</p>
+  <h6>Storage</h6>
+  <p>Keep the powder in an airtight jar.</p>
+  <hr>
+
+  <h2 id="words">Coffee Words</h2>
+  <dl>
+    <dt>Decoction</dt>
+    <dd>The thick coffee liquid from the filter.</dd>
+    <dt>Dabarah</dt>
+    <dd>The wide bowl served with the tumbler.</dd>
+  </dl>
+  <hr>
+
+  <h2>Learn More</h2>
+  <p><a href="https://en.wikipedia.org/wiki/Indian_filter_coffee">Read about filter coffee</a></p>
+  <p><a href="https://developer.mozilla.org" target="_blank">Open MDN Docs</a></p>
+  <p><a href="mailto:hello@example.com">Email us</a></p>
+
+  <p id="footer"><small>Made while learning HTML.</small></p>
+
+</body>
+</html>
