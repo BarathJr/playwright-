@@ -1,0 +1,58 @@
+INLINE CSS
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inline CSS</title>
+</head>
+<body>
+
+    <h1 style="color: blue; text-align: center;">
+        Welcome to CSS
+    </h1>
+
+    <p style="color: green; font-size: 20px;">
+        This is an example of Inline CSS.
+    </p>
+
+</body>
+</html>
+
+INTERNAL CSS
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal CSS</title>
+
+    <style>
+        h1 {
+            color: red;
+            text-align: center;
+        }
+
+        p {
+            color: purple;
+            font-size: 20px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Welcome to CSS</h1>
+
+    <p>This is an example of Internal CSS.</p>
+
+</body>
+</html>
+
+
+EXTERNAl CSS
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    color: orange;
+    font-size: 20px;
+}
